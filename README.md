@@ -1,1 +1,2 @@
-# Vibe-Coding
+# Vib-Coding
+Codechef GPREC

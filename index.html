@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>CodeChef Opening</title>
+  <link rel="stylesheet" href="opening.css" />
+  <link rel="shortcut icon" href="download.jpg" type="image/x-icon">
+</head>
+<body>
+
+<!-- OPENING INTRO -->
+<div id="intro">
+  <svg viewBox="0 0 500 500" class="hud">
+    <defs>
+      <linearGradient id="multiColor" gradientUnits="userSpaceOnUse"
+        x1="0" y1="0" x2="500" y2="0">
+        <stop offset="0%" stop-color="#00ff9c"/>
+        <stop offset="25%" stop-color="#00cfff"/>
+        <stop offset="50%" stop-color="#ffe600"/>
+        <stop offset="75%" stop-color="#ff4d4d"/>
+        <stop offset="100%" stop-color="#00ff9c"/>
+      </linearGradient>
+
+      <filter id="softGlow">
+        <feGaussianBlur stdDeviation="2"/>
+      </filter>
+    </defs>
+
+    <!-- HUD RINGS -->
+    <circle cx="250" cy="250" r="220" class="ring dark"/>
+    <circle cx="250" cy="250" r="205" class="ring multi"/>
+    <circle cx="250" cy="250" r="190" class="ring ticks"/>
+
+    <!-- CODECHEF TEXT -->
+    <g class="codechef-text">
+      <text x="250" y="250" text-anchor="middle" dominant-baseline="middle">
+        CODE CHEF
+      </text>
+    </g>
+  </svg>
+</div>
+
+<audio id="introSound" src="beep.mp3" preload="auto"></audio>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/animejs/3.2.1/anime.min.js"></script>
+<script src="opening.js"></script>
+</body>
+</html>
